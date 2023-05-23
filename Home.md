@@ -1,6 +1,6 @@
 # IP::Geolocation::MMDB
 
-[![Workflow Status](https://github.com/voegelas/IP-Geolocation-MMDB/actions/workflows/linux.yml/badge.svg)](https://github.com/voegelas/IP-Geolocation-MMDB/actions)
+[![Workflow Status](https://github.com/voegelas/IP-Geolocation-MMDB/actions/workflows/linux.yml/badge.svg?branch=main)](https://github.com/voegelas/IP-Geolocation-MMDB/actions)
 [![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/github/voegelas/IP-Geolocation-MMDB?branch=main)](https://ci.appveyor.com/project/voegelas/ip-geolocation-mmdb?branch=main)
 [![Coverage Status](https://coveralls.io/repos/github/voegelas/IP-Geolocation-MMDB/badge.svg?branch=main)](https://coveralls.io/github/voegelas/IP-Geolocation-MMDB?branch=main)
 
