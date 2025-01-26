@@ -9,6 +9,7 @@
 A Perl module that reads MaxMind DB files and maps IP addresses to location information such as country and city names. The module is a replacement for the deprecated MaxMind::DB::Reader module.
 
 - [Documentation](https://metacpan.org/pod/IP::Geolocation::MMDB)
+- [Geo::Location::IP](https://github.com/voegelas/Geo-Location-IP) provides object-oriented wrapper classes.
 - [Mojolicious plugin](https://metacpan.org/pod/Mojolicious::Plugin::Geolocation::MMDB)
 - [Exim and SpamAssassin integration](https://metacpan.org/pod/Mail::Exim::ACL::Geolocation)
 - [Debian and RPM packages](https://build.opensuse.org/package/show/home:voegelas/perl-IP-Geolocation-MMDB)
