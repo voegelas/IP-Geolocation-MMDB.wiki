@@ -14,3 +14,5 @@ A Perl module that reads MaxMind DB files and maps IP addresses to location info
 - [Mojolicious plugin](https://metacpan.org/pod/Mojolicious::Plugin::Geolocation::MMDB)
 - [Exim and SpamAssassin integration](https://metacpan.org/pod/Mail::Exim::ACL::Geolocation)
 - [Debian and RPM packages](https://build.opensuse.org/package/show/home:voegelas/perl-IP-Geolocation-MMDB)
+  - [dbip-asn-lite](https://build.opensuse.org/package/show/home:voegelas/dbip-asn-lite)
+  - [dbip-country-lite](https://build.opensuse.org/package/show/home:voegelas/dbip-country-lite)
