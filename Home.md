@@ -3,8 +3,6 @@
 [![Workflow Status](https://github.com/voegelas/IP-Geolocation-MMDB/actions/workflows/linux.yml/badge.svg?branch=main)](https://github.com/voegelas/IP-Geolocation-MMDB/actions)
 [![Workflow Status](https://github.com/voegelas/IP-Geolocation-MMDB/actions/workflows/macos.yml/badge.svg?branch=main)](https://github.com/voegelas/IP-Geolocation-MMDB/actions)
 [![Workflow Status](https://github.com/voegelas/IP-Geolocation-MMDB/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/voegelas/IP-Geolocation-MMDB/actions)
-[![Coverage Status](https://coveralls.io/repos/github/voegelas/IP-Geolocation-MMDB/badge.svg?branch=main)](https://coveralls.io/github/voegelas/IP-Geolocation-MMDB?branch=main)
-[![build result](https://build.opensuse.org/projects/home:voegelas/packages/perl-IP-Geolocation-MMDB/badge.svg?type=default)](https://build.opensuse.org/package/show/home:voegelas/perl-IP-Geolocation-MMDB)
 
 A Perl module that reads MaxMind DB files and maps IP addresses to location information such as country and city names. The module can replace the deprecated [MaxMind::DB::Reader](https://metacpan.org/pod/MaxMind::DB::Reader) module.
 
